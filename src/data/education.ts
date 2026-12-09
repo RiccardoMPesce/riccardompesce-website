@@ -15,6 +15,7 @@ type Education = {
   readonly year: string;
   readonly result?: string;
   readonly institution: string;
+  readonly overview?: string;
   readonly credits: number;
   readonly coursework: readonly Course[];
   readonly thesis: {
@@ -239,6 +240,8 @@ export const education = [
     degree: "B.Sc. in Computer Engineering · L-8",
     year: "2019",
     institution: "University of Catania, Italy",
+    overview:
+      "Foundations of information engineering: circuit theory, electronics, signals, communications, automatic control, computer architecture.",
     credits: 180,
     thesis: {
       label: "Bachelor’s thesis",

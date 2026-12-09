@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import ts from "typescript";
-import { loadPortfolio } from "../scripts/resume-source.mjs";
+import { loadPortfolio } from "../scripts/portfolio-source.mjs";
 
 const source = await readFile(new URL("../src/data/course-syllabi.ts", import.meta.url), "utf8");
 const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext } });

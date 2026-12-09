@@ -47,46 +47,54 @@ type Portfolio = {
 
 /**
  * @description Public career content reconciled with the English Google Doc and
- * LinkedIn profile on 11 November 2026; the author confirmed July 2026 for the ALTEN
+ * LinkedIn profile on 11 November 2026; the author confirmed June 2026 for the ALTEN
  * role transition. Academic foundations remain separate from professional work;
  * private contact details and the source document's access URL are omitted.
  */
 export const portfolio = {
   experiences: [
     {
+      id: "alten-solutions",
+      employer: "ALTEN",
+      role: "Solutions Engineer · Sisal Cross Factory",
+      period: "Dec 2026 — Present",
+      location: "Rome, Italy · Fully remote",
+      focus: ["systems", "data", "business"],
+      summary:
+        "Sisal's area for accounting, regulatory compliance and enterprise integration within the Flutter Entertainment group (terminal lifecycle across the retail network, retailer identity and access, regulatory reporting, partner integration).",
+      contributions: [
+        "Group ERP migration for revenue accounting in a multi-party programme with Flutter and a Big Four consulting firm across the UK, India and Italy.",
+        "Working sessions with accounting, compliance and business teams.",
+        "Adapters, data mappings and re-engineered flows aligned with the group standard.",
+        "Revenue reconciliation across systems with traceability for financial controls, audits and regulatory obligations.",
+      ],
+      tools: ["Java", "Spring Boot", "Oracle Cloud Infrastructure", "Kafka"],
+    },
+    {
       id: "alten-lead",
       employer: "ALTEN",
       role: "Technical Lead · Sisal Community",
-      period: "Jul 2026 — Present",
+      period: "Jun 2026 — Dec 2026",
       location: "Rome, Italy · Fully remote",
       focus: ["leadership", "systems", "business"],
       summary:
-        "Technical ownership of a fixed-price project, connecting architecture, delivery and business priorities.",
+        "Client-facing ownership of a fixed-price project: scope negotiation with the client and vendor coordination, connected to architecture and delivery.",
       contributions: [
-        "Lead solution architecture, feasibility studies, engineering standards, team coordination and release planning within budget constraints.",
         "Translate business requirements into technical solutions, negotiate scope and delivery trade-offs, and coordinate vendors and stakeholders across the UK, Thailand and Albania.",
-        "Drive distributed systems integrations and migrations involving Kafka, Redis, Kubernetes, Azure Pub/Sub and GitOps.",
+        "Lead solution architecture, feasibility studies, engineering standards, team coordination and release planning within budget constraints.",
+        "Drive distributed systems integrations and migrations across Oracle Cloud and Azure.",
         "Manage integrations and migrations involving Tipster and Social Plus, aligning technical choices with vendor capabilities and delivery priorities.",
         "Oversee security and data governance, supporting GDPR-related compliance, technical audits and delivery quality.",
         "Led delivery of the agreed scope on time and within budget, contributing to negotiations for a one-year extension into 2027 and additional feature purchases, with further releases scheduled.",
         "Conduct technical interviews for ALTEN Italy and Switzerland.",
       ],
-      tools: [
-        "Java",
-        "Spring Boot",
-        "Kafka",
-        "Redis",
-        "Kubernetes",
-        "Azure",
-        "Argo CD",
-        "GitOps",
-      ],
+      tools: ["Java", "Kafka", "Kubernetes", "Oracle Cloud", "Azure"],
     },
     {
       id: "alten-backend",
       employer: "ALTEN",
       role: "Backend Engineer · Sisal PAM",
-      period: "May 2025 — Jul 2026",
+      period: "May 2025 — Jun 2026",
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "data"],
       summary:
@@ -98,17 +106,7 @@ export const portfolio = {
         "Supported observability, reliability and continuous modernization in collaboration with distributed engineering teams, including Sisal Albania.",
         "Participated in architecture discussions and technology evaluations, including experimentation with emerging Java releases.",
       ],
-      tools: [
-        "Java",
-        "Spring Boot",
-        "Spring Batch",
-        "Spring Security",
-        "Spring Cloud",
-        "Kafka",
-        "SQL",
-        "Oracle Cloud",
-        "Kubernetes",
-      ],
+      tools: ["Java", "Spring Boot", "Kafka", "Oracle Cloud", "Kubernetes"],
     },
     {
       id: "discovery-reply",
@@ -126,19 +124,7 @@ export const portfolio = {
         "Delivered and maintained web solutions for Italgas, BAPS and Mediaset using WordPress, PHP and Figma, developed custom plugins and mentored a junior colleague.",
         "Explored Camunda workflow orchestration and experimented with AI-assisted development, including Cline and internal Reply tools.",
       ],
-      tools: [
-        "Java",
-        "Spring Boot",
-        "OpenAPI",
-        "Kong",
-        "AWS",
-        "Terraform",
-        "Jenkins",
-        "PHP",
-        "React",
-        "WordPress",
-        "Figma",
-      ],
+      tools: ["Java", "Spring Boot", "OpenAPI", "AWS", "Terraform"],
     },
     {
       id: "gig",
@@ -157,16 +143,7 @@ export const portfolio = {
         "Implemented monitoring and alerting to detect processing failures and notify the relevant teams through Slack and email.",
         "Supported BI, Data Science and QA teams, with exposure to FastAPI-based machine learning deployment workflows.",
       ],
-      tools: [
-        "Kafka",
-        "RabbitMQ",
-        "NiFi",
-        "Avro",
-        "ClickHouse",
-        "PostgreSQL",
-        "Python",
-        "Kubernetes/OpenShift",
-      ],
+      tools: ["Kafka", "RabbitMQ", "NiFi", "ClickHouse", "Python"],
     },
     {
       id: "evolution",
@@ -176,7 +153,7 @@ export const portfolio = {
       location: "Saint Julian’s, Malta · Hybrid",
       focus: ["data", "business"],
       summary:
-        "Commercial analysis and reporting for international Key Account Managers and business leadership.",
+        "KPI analysis for Key Account Managers and commercial leadership, including support for an expansion into newly regulated US markets.",
       contributions: [
         "Designed and presented BI dashboards for Key Account Managers, supporting customer portfolio analysis and product performance evaluation across GGR, wagering, player activity, churn and retention, with month-on-month and year-on-year reporting.",
         "Supported US commercial teams in newly regulated markets and reporting for the integrated NetEnt and Red Tiger brands.",
@@ -202,24 +179,6 @@ export const portfolio = {
       ],
       tools: ["Java", "Groovy", "SQL", "Python", "Excel"],
     },
-    {
-      id: "appen-pages",
-      employer: "Appen | iSoftStone (Contract work)",
-      role: "Rater",
-      period: "Feb 2017 — Apr 2020",
-      location: "Remote",
-      focus: ["data", "business"],
-      summary:
-        "Rater for Appen and iSoftStone, evaluating relevance of search results, Facebook ads and accuracy of business page descriptions.",
-      contributions: [
-        "Assessed accuracy of business-page descriptions, and relevance of ads andsearch results.",
-      ],
-      tools: [
-        "Facebook Business Pages",
-        "Facebook Ads",
-        "Internal web-based evaluation platform",
-      ],
-    },
   ],
   projects: [
     {
@@ -237,58 +196,8 @@ export const portfolio = {
       issuer: "Cambridge English",
       issued: "Mar 2022",
     },
-    { name: "Data Engineer", issuer: "Databricks", issued: "Jul 2021" },
-    { name: "Data Scientist", issuer: "Databricks", issued: "Jul 2021" },
-    { name: "SQL Analyst", issuer: "Databricks", issued: "Jul 2021" },
-    {
-      name: "Data Analysis with Python",
-      issuer: "University of Helsinki",
-      issued: "Dec 2020",
-    },
-    { name: "Cloud Core", issuer: "IBM", issued: "Dec 2020" },
-    {
-      name: "Scientific Computing with Python",
-      issuer: "freeCodeCamp",
-      issued: "Nov 2020",
-    },
-    {
-      name: "Natural Language Processing Specialization",
-      issuer: "Coursera",
-      issued: "Oct 2020",
-    },
-    {
-      name: "AI for Medicine Specialization",
-      issuer: "Coursera",
-      issued: "Aug 2020",
-    },
-    {
-      name: "DeepLearning.AI TensorFlow Developer Specialization",
-      issuer: "Coursera",
-      issued: "Jul 2020",
-    },
-    {
-      name: "Deep Learning Specialization",
-      issuer: "Coursera",
-      issued: "Jun 2020",
-    },
-    {
-      name: "Machine Learning by Stanford University on Coursera",
-      issuer: "Coursera",
-      issued: "Feb 2019",
-    },
   ],
-  community: [
-    {
-      role: "Community Relations Volunteer",
-      organization: "IPSIA E. Fermi",
-      period: "Dec 2013 — Feb 2014",
-    },
-    {
-      role: "Volunteer Tourist Guide",
-      organization: "eTwinning",
-      period: "Oct 2013",
-    },
-  ],
+  community: [],
   capabilities: [
     {
       title: "Engineering leadership",
@@ -339,7 +248,7 @@ export const portfolio = {
   toolkit: [
     {
       title: "Programming & frameworks",
-      tools: "Java, Spring Boot, Python, SQL, PHP, JavaScript",
+      tools: "Java, Spring Boot, Python, SQL, JavaScript",
     },
     {
       title: "Cloud & infrastructure",

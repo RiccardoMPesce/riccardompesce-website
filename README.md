@@ -111,12 +111,12 @@ avoid shifts when switching. No external UI library or network service is used.
 
 ## Modal controls and scrolling
 
-Download, sharing and article-image preview controls use underlined text with a
+Sharing and article-image preview controls use underlined text with a
 shared window icon. They remain native buttons with `aria-haspopup="dialog"`
 because they perform an action rather than navigate. Keyboard focus and 44px
 minimum targets are preserved.
 
-Native download/share dialogs use `src/styles/modals.css`: a transparent fixed
+Native share dialogs use `src/styles/modals.css`: a transparent fixed
 viewport shell allows a tall panel to scroll while the page underneath stays
 locked. The panel itself has natural height, with no separate inner scrollbar.
 Closing the dialog releases the CSS scroll lock automatically. Image previews
@@ -253,75 +253,9 @@ for reference. That directory is not loaded as public blog content.
 
 ## Portfolio
 
-### Downloadable full portfolio
-
-The portfolio offers English and Italian downloads in PDF and editable DOCX.
-The single-column full portfolio follows the supplied reference's section order
-and includes all public roles, contributions, coursework, thesis research,
-credentials, projects and community activities. It is intentionally detailed,
-not a short application CV. The July 2026 ALTEN transition follows the current
-portfolio. The private telephone number is omitted.
-
-`ResumeDownload.astro` progressively enhances four static download links with
-a small **Download full CV** button beside **View full CV**. The button
-opens a native dialog with language and format selectors, keyboard focus
-containment, Escape/close dismissal and focus restoration. Without JavaScript,
-a compact disclosure provides all four direct download links.
-DOCX uses native Word paragraphs, headings and lists, Arial, one column and no
-tables, text boxes, macros or content in headers/footers. Google Docs supports
-[editing Office files](https://support.google.com/docs/answer/9406611?hl=en).
-This conservative layout supports editing in Word and Google Docs; identical
-pagination across versions and fonts is not guaranteed. Native Word and Google
-Docs round-trip verification remains necessary before claiming full compatibility.
-
-The English source is `src/data/portfolio.ts` and `src/data/education.ts`;
-`src/data/resume-it.json` is the reviewed Italian counterpart. Keep the same
-structure, entry counts, numbers and evidence URLs in both languages. Original
-thesis and credential titles and technology names are retained. Export rejects
-missing entries or changed evidence URLs. Translation meaning still needs review.
-`scripts/generate-resume.py` owns document layout and the bilingual introduction.
-Generated files are committed under `public/portfolio-downloads/`, so deployment needs no
-Python or office conversion service.
-
-After content or layout changes, regenerate all four files. Use a Python
-environment containing `python-docx`, `pdf2image` and `pypdf`, plus LibreOffice
-and Poppler. Set `RESUME_PYTHON` to that interpreter and `RESUME_RENDERER` to
-the Documents skill's `render_docx.py` (the Codex bundled runtime was used for
-the initial exports). Arial must be installed and visible to the renderer;
-configure its font search path if necessary, and verify that `pdffonts` reports
-embedded Arial rather than a substitute. Font files are not distributed in
-this repository. From the repository root:
-
-```sh
-node scripts/export-resume.mjs /tmp/master-resume-source.json
-"$RESUME_PYTHON" scripts/generate-resume.py /tmp/master-resume-source.json public/portfolio-downloads
-"$RESUME_PYTHON" "$RESUME_RENDERER" public/portfolio-downloads/riccardo-pesce-full-portfolio-en.docx --output_dir /tmp/resume-en --emit_pdf
-"$RESUME_PYTHON" "$RESUME_RENDERER" public/portfolio-downloads/riccardo-pesce-full-portfolio-it.docx --output_dir /tmp/resume-it --emit_pdf
-cp /tmp/resume-en/riccardo-pesce-full-portfolio-en.pdf public/portfolio-downloads/
-cp /tmp/resume-it/riccardo-pesce-full-portfolio-it.pdf public/portfolio-downloads/
-```
-
-Inspect every rendered page and check both language versions before accepting
-new assets. Then run `node scripts/check-resume.mjs --write` to record their
-hashes (`npm run resume:accept`), then run `npm test` and `npm run build`.
-The build rejects stale content/layout fingerprints, missing assets or modified
-file hashes. `npm run resume:check` verifies downloads independently. Diagnostics
-name the stale source/layout or exact missing/modified file. Tests also check the
-committed artifacts against the current generator, and CI runs them before build.
-The v2 source fingerprint hashes canonical exported English/Italian data and the
-generator; whitespace, TypeScript formatting and object key order do not invalidate
-reviewed documents. The manifest migration preserved all four binary hashes and
-verified equivalence of exported content against the previous reviewed sources.
-Keep the generator's Arial aligned with the reviewed downloads. Font changes
-require regenerating and visually reviewing both PDF/DOCX language versions. Updating the
-manifest alone does not regenerate or validate content. Normal builds never
-rewrite or automatically accept the manifest.
-Test all four selections, keyboard navigation, narrow layouts, both themes,
-JavaScript disabled and navigation away/back when browser verification is available.
-
 The Portfolio combines the English Google Doc titled `RiccardoMPesce` with the
 author's [LinkedIn profile](https://www.linkedin.com/in/riccardomariapesce/),
-reviewed on 11 November 2026. The author confirmed July 2026 for the transition
+reviewed on 11 November 2026. The author confirmed June 2026 for the transition
 from Backend Engineer to Technical Lead at ALTEN. Professional history,
 qualifications and project statements are author-reported, not independently
 audited outcomes. Academic coursework is explicitly separate from

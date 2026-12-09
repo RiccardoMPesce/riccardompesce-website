@@ -1,25 +1,19 @@
 ---
 title: "About"
-description: "Riccardo Pesce — Computer Engineer (M.Sc., 110/110 cum laude) working across distributed systems, data, technical leadership, and the intersection of software and physical systems."
+description: "Riccardo Pesce — Computer Engineer (M.Sc., 110/110 cum laude) working on critical systems where engineering meets the physical world: industrial automation and control, OT security, industrial networks and the software, data and AI that run them."
 ---
 
-I’m Riccardo Pesce, a Computer Engineer (M.Sc., 110/110 cum laude) based in Catania, Italy. Over the past years, I have worked across commercial analysis, data engineering, distributed systems, and technical leadership within regulated, commercial, and international environments including financial/insurance services, regulated gaming, and large-scale media.
+I'm a Computer Engineer (M.Sc., 110/110 cum laude, University of Catania) with 6+ years of making critical systems work in production, side by side with the people who depend on them. My focus is critical systems where engineering meets the physical world: industrial automation and control, OT security, industrial networks and the software, data and AI that run them.
 
-## Background and how I work
+I've owned delivery for international clients in regulated industries, including Sky, Sisal, Italgas, Mediaset and gaming operators across Europe and the US: from feasibility studies and requirements gathered on-site with the customer, to engineering standards, audits and production.
 
-In my day-to-day work as a Technical Lead, I’ve focused on feasibility studies, system architecture, scope negotiation, and coordinating cross-border teams within clear budget and operational constraints. Earlier in my career, working closely with commercial directors and Key Account Managers taught me how to read technical choices through data, KPIs, and real business trade-offs.
+I work on the business side of engineering too: negotiating scope and trade-offs directly with clients, coordinating vendors across the UK, Thailand and Albania, and supporting Key Account Managers and commercial leadership with KPI analysis during an expansion into newly regulated US markets. I care about B2B relationships where technical credibility and commercial outcomes go together.
 
-What interests me most is how the pieces of a system connect: how data moves under load, where bottlenecks form, and how technical decisions affect both the people running a system and the commercial outcomes behind it.
+My M.Sc. paired software engineering with a Networks & Automation area: industrial networks (PROFINET, OPC UA, Modbus), control systems and PLC programming, IoT and cyber-physical systems, cybersecurity and AI, with a deep learning thesis. I keep it sharp through continuous training in OT/ICS and offensive security.
 
-My academic background at the University of Catania is rooted in **industrial automation, control systems, real-time networks, electronics, and applied AI**—covering PLC programming (IEC 61131-3 / TIA Portal), industrial protocols (PROFINET, OPC UA, EtherCAT, TSN, Modbus), embedded/RTOS architectures, and research in domain adaptation and multimodal signal processing (EEG/fMRI). Those foundations continue to shape how I think about software in relation to physical and operational environments.
+Focus: energy, oil & gas, process industries, utilities, semiconductors and telecommunications, in roles with real responsibility for systems and clients: solutions, application and pre-sales engineering; technical account management and B2B relationships with industrial clients; industrial automation, control systems, DCS and commissioning; OT/ICS security (IEC 62443, NIS2); industrial software, AI and data; industrial networks and telecom for critical infrastructure.
 
-## Direction and areas of focus
-
-Looking ahead, I am steering my work toward environments where engineering meets physical systems and commercial strategy: **industrial automation, energy, semiconductors, Edge AI, and cyber-physical security**.
-
-I’m particularly drawn to customer-facing technical roles—such as **Field Application Engineering, Technical Account Management, Presales, and Systems Architecture**—where solid engineering judgment helps translate complex capabilities into practical adoption for clients and partners.
-
-This website is where I work through problems in those domains from first principles, examine architectural trade-offs, and keep a clear record of what holds up in practice.
+This site documents the problems behind my projects, the decisions I make and what I learn.
 
 ## Outside of work
 

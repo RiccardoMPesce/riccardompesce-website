@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     url: "https://riccardompesce.com/",
     title: "Riccardo M. Pesce",
     description:
-      "First-principles engineering across industrial automation, Edge AI, OT security, and quantitative systems — architectural notes and B2B strategy.",
+      "First-principles engineering for cyber-physical and industrial systems: automation, control, OT security and industrial AI.",
     author: "Riccardo M. Pesce",
     profile: "https://github.com/riccardompesce",
     ogImage: "og.png",

@@ -6,7 +6,6 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import Footer from "@/components/Footer.astro";
 import Portrait from "@/components/Portrait.astro";
 import ProjectCarousel from "@/components/ProjectCarousel.astro";
-import ResumeDownload from "@/components/ResumeDownload.astro";
 import CourseSyllabus from "@/components/CourseSyllabus.astro";
 import IconListTree from "@/assets/icons/IconListTree.svg";
 import { portfolio } from "@/data/portfolio";
@@ -20,11 +19,18 @@ const sections = [
   { id: "projects", label: "Projects" },
   { id: "capabilities", label: "Skills" },
 ] as const;
+const industrialCourses: readonly string[] = [
+  "Industrial Informatics",
+  "Industrial Automation Networks",
+  "Control Systems Technology",
+  "Internet of Things Based Smart Systems",
+  "Information Systems Security",
+];
 ---
 
 <Layout
   title={`Portfolio | ${config.site.title}`}
-  description="Riccardo M. Pesce’s career across technical leadership, systems engineering, data and business solutions. Explore experience, skills and education."
+  description="Riccardo M. Pesce, Computer Engineer: automation, control, OT security and the software, data and AI that run them. Client-facing experience, education and skills."
 >
   <Header />
   <Breadcrumb />
@@ -59,7 +65,6 @@ const sections = [
             />
             View full CV
           </button>
-          <ResumeDownload />
         </div>
         <span data-navigation-sentinel class="block h-px" aria-hidden="true"
         ></span>
@@ -91,10 +96,12 @@ const sections = [
             From systems engineering to technical leadership and B2B decisions.
           </h2>
           <p class="reading-copy text-muted-foreground mt-6">
-            Computer Engineer (M.Sc., 110/110 cum laude). I work where
-            architecture, data, and applied AI meet real operational
-            constraints, turning technical trade-offs into clear commercial
-            decisions across complex, high-reliability environments.
+            Computer Engineer (M.Sc., 110/110 cum laude) working on critical
+            systems where engineering meets the physical world: automation,
+            control, OT security and the software, data and AI that run them.
+            Client-facing by background: requirements on-site, scope
+            negotiation, vendor coordination and commercial analysis for Key
+            Account Managers. Italian (native), English (C1).
           </p>
           <div
             class="mt-7 flex flex-col items-stretch gap-5 md:flex-row md:flex-wrap md:items-center"
@@ -125,27 +132,9 @@ const sections = [
               <dd class="mt-2 font-medium">Italian · English C1</dd>
             </div>
           </dl>
-          <details class="content-card mt-8">
-            <summary class="text-link w-fit cursor-pointer"
-              >Community involvement</summary
-            >
-            <p class="mt-4 text-sm leading-relaxed">
-              Alongside my studies, my academic activities and associations
-              included EESTEC and GDG Catania.
-            </p>
-            <ul class="mt-4 grid gap-4">
-              {
-                portfolio.community.map(activity => (
-                  <li class="border-border border-t pt-4">
-                    <h3 class="font-semibold">{activity.role}</h3>
-                    <p class="text-muted-foreground mt-2 text-sm">
-                      {activity.organization} · {activity.period}
-                    </p>
-                  </li>
-                ))
-              }
-            </ul>
-          </details>
+          <p class="text-muted-foreground mt-8 text-sm leading-relaxed">
+            Technical communities during my studies: EESTEC and GDG Catania.
+          </p>
         </section>
 
         <section
@@ -274,6 +263,9 @@ const sections = [
                       {education.result}
                     </p>
                   )}
+                  {"overview" in education && (
+                    <p class="reading-copy mt-3">{education.overview}</p>
+                  )}
                   <details
                     class="thesis-panel mt-6"
                     aria-label={`Thesis · ${education.degree}`}
@@ -319,18 +311,30 @@ const sections = [
                       grades are omitted. Credit values are expressed in
                       university credits.
                     </p>
-                    {[1, 2, 3].map(year => {
-                      const subjects = education.coursework.filter(
-                        subject => subject.year === year
-                      );
+                    {[
+                      {
+                        label: "Industrial & Automation",
+                        subjects: education.coursework.filter(subject =>
+                          industrialCourses.includes(subject.name)
+                        ),
+                      },
+                      ...[1, 2, 3].map(year => ({
+                        label: `Year ${year}`,
+                        subjects: education.coursework.filter(
+                          subject =>
+                            subject.year === year &&
+                            !industrialCourses.includes(subject.name)
+                        ),
+                      })),
+                    ].map(({ label, subjects }) => {
                       return (
                         subjects.length > 0 && (
                           <section
                             class="mt-6"
-                            aria-label={`Year ${year} academic activities`}
+                            aria-label={`${label} academic activities`}
                           >
                             <h4 class="text-accent text-sm font-semibold">
-                              Year {year}
+                              {label}
                             </h4>
                             <ul class="border-border mt-3 divide-y border-y">
                               {subjects.map(subject => (
@@ -380,16 +384,21 @@ const sections = [
               id="credentials-title"
               class="text-accent text-xl font-semibold"
             >
-              Credentials & continued learning
+              Credentials
             </h3>
             <p class="section-intro text-sm">
-              Language assessment, technical courses and learning programmes
-              listed on my LinkedIn profile. These complement my academic and
-              professional experience.
+              Language certification, complementing my academic and professional
+              experience.
             </p>
             <details class="content-card mt-5">
               <summary class="text-link w-fit cursor-pointer"
-                >Explore {portfolio.credentials.length} selected credentials and programmes</summary
+                >{
+                  `Explore ${portfolio.credentials.length} ${
+                    portfolio.credentials.length === 1
+                      ? "credential"
+                      : "credentials"
+                  }`
+                }</summary
               >
               <ul class="mt-5 grid gap-4 md:grid-cols-2">
                 {

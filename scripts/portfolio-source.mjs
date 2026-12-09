@@ -1,21 +1,7 @@
 import { readFile } from "node:fs/promises";
-import { resumeFingerprint } from "./resume-fingerprint.mjs";
 import ts from "typescript";
 
 const root = new URL("../", import.meta.url);
-/**
- * @description Fingerprint exported content and document layout while ignoring source formatting.
- * @returns {Promise<string>} SHA-256 digest of all resume inputs.
- * @throws {Error} If a required input cannot be read.
- */
-export async function resumeDigest() {
-  const [en, translation, generator] = await Promise.all([
-    loadPortfolio(),
-    readFile(new URL("src/data/resume-it.json", root), "utf8"),
-    readFile(new URL("scripts/generate-resume.py", root), "utf8"),
-  ]);
-  return resumeFingerprint({ en, it: JSON.parse(translation) }, generator);
-}
 
 /**
  * @description Load the same public career data used by Astro without bundling site configuration.

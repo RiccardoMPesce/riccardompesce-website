@@ -37,17 +37,19 @@ type Education = {
  * in a specific year or teaching channel. The master elective description follows
  * the author's clarification that professional experience at Oney was recognized.
  * The bachelor additional activity follows the author's account of a theoretical
- * ML pipeline discussion connected to their Appen evaluator work.
+ * ML pipeline discussion.
  * The master additional activity follows the supplied AXLE course flyer.
  * Thesis summaries follow the supplied bachelor thesis DOCX and master thesis
  * presentation PDF; results describe those experiments, not general guarantees.
  */
 export const education = [
   {
-    degree: "M.Sc. in Computer Engineering · LM-32",
+    degree: "M.Sc. in Computer Engineering (LM-32)",
     year: "2023",
-    result: "110/110 with honours",
+    result: "110/110 cum laude",
     institution: "University of Catania, Italy",
+    overview:
+      "Relevant coursework: industrial automation and control (PLC programming, IEC 61131-3, Siemens TIA Portal, PID), industrial networks (PROFINET, OPC UA, Modbus, TSN, OMNeT++ simulation), IoT and cyber-physical systems, cybersecurity, AI.",
     credits: 120,
     thesis: {
       label: "Master’s thesis",
@@ -237,11 +239,11 @@ export const education = [
     ],
   },
   {
-    degree: "B.Sc. in Computer Engineering · L-8",
+    degree: "B.Sc. in Computer Engineering (L-8)",
     year: "2019",
     institution: "University of Catania, Italy",
     overview:
-      "Foundations of information engineering: circuit theory, electronics, signals, communications, automatic control, computer architecture.",
+      "Foundations of information engineering: automatic control and feedback, circuit theory and electronics, signal theory, telecommunications, computer architectures, embedded systems.",
     credits: 180,
     thesis: {
       label: "Bachelor’s thesis",
@@ -485,7 +487,7 @@ export const education = [
         credits: 3,
         year: 3,
         description:
-          "Theoretical discussion of an end-to-end machine learning data pipeline, connected to my work evaluating advertisement relevance and Business Page descriptions for Appen. Considered how a hypothetical pipeline could extract content and evaluator judgments, transform them through cleaning, normalization, deduplication and label-quality checks, and load raw data, curated datasets and annotation metadata into separate storage layers. Discussed dataset versioning, train/validation/test separation, feature preparation, and how human assessments could support training and evaluating classification or ranking models. The architecture is illustrative; it does not describe Appen’s internal platform.",
+          "Theoretical discussion of an end-to-end machine learning data pipeline for human-evaluated content. Considered how a hypothetical pipeline could extract content and evaluator judgments, transform them through cleaning, normalization, deduplication and label-quality checks, and load raw data, curated datasets and annotation metadata into separate storage layers. Discussed dataset versioning, train/validation/test separation, feature preparation, and how human assessments could support training and evaluating classification or ranking models. The architecture is illustrative.",
         syllabus: null,
       },
       {

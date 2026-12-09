@@ -253,10 +253,8 @@ for reference. That directory is not loaded as public blog content.
 
 ## Portfolio
 
-The Portfolio combines the English Google Doc titled `RiccardoMPesce` with the
-author's [LinkedIn profile](https://www.linkedin.com/in/riccardomariapesce/),
-reviewed on 11 November 2026. The author confirmed June 2026 for the transition
-from Backend Engineer to Technical Lead at ALTEN. Professional history,
+The Portfolio follows the author's master CV, aligned on 9 December 2026.
+Professional history,
 qualifications and project statements are author-reported, not independently
 audited outcomes. Academic coursework is explicitly separate from
 professional experience. The telephone number and private document link are not
@@ -267,9 +265,8 @@ changes, then rebuild. There is no automatic Google Drive or LinkedIn
 synchronization, browser-side account access or credential requirement. The
 original Google Doc and LinkedIn profile are unchanged.
 
-The timeline includes nine roles, including earlier Appen and iSoftStone
-contracts. Separate sections cover the CMD Call Graph open-source contribution,
-twelve selected credentials and learning programmes, and community activities.
+The timeline includes seven roles. Separate sections cover the CMD Call Graph
+open-source contribution and the Cambridge English First Certificate.
 The project's public repository verifies its description and Microsoft hosting;
 it does not establish employment at Microsoft or project ownership. Learning
 programmes retain their reported titles and issue dates; they are not presented
@@ -284,12 +281,12 @@ professional experience at Oney Insurance, complemented by data science,
 software development, machine learning and analytics. This description is
 author-supplied; the transcript labels it generically as an elective.
 For the bachelor additional activity (3 credits, year 3), the author specified
-a theoretical ML-pipeline discussion linked to their Appen evaluator work.
+a theoretical ML-pipeline discussion.
 It is displayed as “Additional Skills for Employment” and covers ETL, raw and
 curated storage, annotation quality, dataset versioning and ML training/evaluation.
 Its content is author-supplied rather than taken from an official syllabus;
-the example architecture is hypothetical, not a description of Appen's internal
-systems or a claim that the author implemented them.
+the example architecture is hypothetical, not a description of a real
+system or a claim that the author implemented it.
 The master activity with the same display name follows the supplied
 `Axle-3CFU_0.pdf` flyer: AXLE ICT Solutions' Project Life Cycle course, 30 hours
 in English, covering initial setup, completion and maintenance, technical tools,
@@ -383,7 +380,7 @@ technologies on desktop and stacks them on mobile. Reading lines are limited
 to 65 characters where space permits.
 
 The complete portfolio contains Summary, Experience, Education, Projects and
-Skills, with the toolkit in Skills and community involvement in Summary.
+Skills, with the toolkit in Skills.
 It now uses `data-plain-view` so its section navigation keeps ordinary document
 semantics and every section stays visible in full mode. The legacy tab-view
 button stays hidden; the complete document is always visible. Section links retain smooth scrolling and the

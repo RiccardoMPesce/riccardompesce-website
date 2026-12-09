@@ -28,11 +28,6 @@ type Portfolio = {
     readonly issuer: string;
     readonly issued: string;
   }[];
-  readonly community: readonly {
-    readonly role: string;
-    readonly organization: string;
-    readonly period: string;
-  }[];
   readonly capabilities: readonly {
     readonly title: string;
     readonly description: string;
@@ -46,136 +41,143 @@ type Portfolio = {
 };
 
 /**
- * @description Public career content reconciled with the English Google Doc and
- * LinkedIn profile on 11 November 2026; the author confirmed June 2026 for the ALTEN
- * role transition. Academic foundations remain separate from professional work;
- * private contact details and the source document's access URL are omitted.
+ * @description Public career content aligned with the author's master CV on
+ * 9 December 2026. Academic foundations remain separate from professional work;
+ * private contact details are omitted.
  */
 export const portfolio = {
   experiences: [
     {
       id: "alten-solutions",
-      employer: "ALTEN",
-      role: "Solutions Engineer · Sisal Cross Factory",
-      period: "Dec 2026 — Present",
+      employer: "ALTEN Italia",
+      role: "Solutions Engineer – Sisal Cross Factory",
+      period: "Dec 2026 – Present",
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "data", "business"],
       summary:
-        "Sisal's area for accounting, regulatory compliance and enterprise integration within the Flutter Entertainment group (terminal lifecycle across the retail network, retailer identity and access, regulatory reporting, partner integration).",
+        "Cross Factory is Sisal's area for accounting, regulatory compliance and enterprise integration, within the Flutter Entertainment group: terminal lifecycle across the retail network, retailer identity and access, regulatory reporting and integration with partner systems.",
       contributions: [
-        "Group ERP migration for revenue accounting in a multi-party programme with Flutter and a Big Four consulting firm across the UK, India and Italy.",
-        "Working sessions with accounting, compliance and business teams.",
-        "Adapters, data mappings and re-engineered flows aligned with the group standard.",
-        "Revenue reconciliation across systems with traceability for financial controls, audits and regulatory obligations.",
+        "Group ERP migration for revenue accounting, in a multi-party programme with Flutter and a Big Four consulting firm across the UK, India and Italy.",
+        "Working sessions with accounting, compliance and business departments, group stakeholders and external consultants, turning reporting needs, data sources and controls into tailored integration solutions.",
+        "Adapters, data mappings and re-engineered flows between the player account management platform and retail and online business platforms, aligned with the group standard.",
+        "Revenue reconciliation across systems, with traceability for financial controls, audits and regulatory obligations.",
+        "Integration and production operations on business-critical services.",
       ],
       tools: ["Java", "Spring Boot", "Oracle Cloud Infrastructure", "Kafka"],
     },
     {
       id: "alten-lead",
-      employer: "ALTEN",
-      role: "Technical Lead · Sisal Community",
-      period: "Jun 2026 — Dec 2026",
+      employer: "ALTEN Italia",
+      role: "Technical Lead – Sisal Community",
+      period: "Jun 2026 – Dec 2026",
       location: "Rome, Italy · Fully remote",
       focus: ["leadership", "systems", "business"],
       summary:
-        "Client-facing ownership of a fixed-price project: scope negotiation with the client and vendor coordination, connected to architecture and delivery.",
+        "Technical delivery of Sisal Community, a fixed-price digital platform, in a client-facing solutions role.",
       contributions: [
-        "Translate business requirements into technical solutions, negotiate scope and delivery trade-offs, and coordinate vendors and stakeholders across the UK, Thailand and Albania.",
-        "Lead solution architecture, feasibility studies, engineering standards, team coordination and release planning within budget constraints.",
-        "Drive distributed systems integrations and migrations across Oracle Cloud and Azure.",
-        "Manage integrations and migrations involving Tipster and Social Plus, aligning technical choices with vendor capabilities and delivery priorities.",
-        "Oversee security and data governance, supporting GDPR-related compliance, technical audits and delivery quality.",
-        "Led delivery of the agreed scope on time and within budget, contributing to negotiations for a one-year extension into 2027 and additional feature purchases, with further releases scheduled.",
-        "Conduct technical interviews for ALTEN Italy and Switzerland.",
+        "Led end-to-end delivery: solution architecture, engineering standards, feasibility studies, team coordination and release planning within budget constraints.",
+        "Translated business requirements into technical solutions and negotiated feature scope and delivery trade-offs with the client.",
+        "Coordinated international vendors and stakeholders across the UK, Thailand and Albania.",
+        "Drove high-availability, event-driven distributed systems architecture, integrations and migrations.",
+        "Oversaw security, data governance and GDPR-related compliance, supporting technical audits and delivery quality.",
+        "Delivered the agreed scope on time and within budget, contributing to negotiations for a one-year extension into 2027 and the client's purchase of additional features beyond the original fixed-price scope.",
+        "Conducted technical interviews for ALTEN Italy and Switzerland.",
       ],
-      tools: ["Java", "Kafka", "Kubernetes", "Oracle Cloud", "Azure"],
+      tools: ["Java", "Spring Boot", "Kafka", "Azure Pub/Sub", "Kubernetes"],
     },
     {
-      id: "alten-backend",
-      employer: "ALTEN",
-      role: "Backend Engineer · Sisal PAM",
-      period: "May 2025 — Jun 2026",
+      id: "alten-pam",
+      employer: "ALTEN Italia",
+      role: "Software Engineer – Sisal PAM",
+      period: "May 2025 – Jun 2026",
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "data"],
       summary:
-        "Modernization of player account services, from a complex PL/SQL codebase to modular Java services.",
+        "Modernization of Sisal's Player Account Management platform, supporting player account operations in a regulated gaming environment.",
       contributions: [
-        "Contributed, under the team lead’s coordination, to decomposing a PL/SQL codebase into approximately eight Java/Spring Boot microservices, streamlining development, testing and deployment within a time-and-materials engagement.",
-        "Worked with event-driven services using Kafka, transactional outbox and CQRS patterns to support distributed data processing and integration.",
-        "Developed integration and batch components with Spring Data, Spring Batch, Spring Kafka, Spring Security and Spring Cloud, using SQL databases, Oracle Cloud Infrastructure and Kubernetes.",
-        "Supported observability, reliability and continuous modernization in collaboration with distributed engineering teams, including Sisal Albania.",
-        "Participated in architecture discussions and technology evaluations, including experimentation with emerging Java releases.",
+        "Contributed to decomposing a legacy PL/SQL platform into approximately eight modular, event-driven services, streamlining development, testing and deployment.",
+        "Supported reliability, observability and continuous modernization of production services, collaborating with distributed teams in Italy and Albania.",
       ],
-      tools: ["Java", "Spring Boot", "Kafka", "Oracle Cloud", "Kubernetes"],
+      tools: [
+        "Java",
+        "Spring Boot",
+        "Oracle Cloud Infrastructure",
+        "Kubernetes",
+        "Argo CD",
+      ],
     },
     {
       id: "discovery-reply",
       employer: "Discovery Reply",
-      role: "Software & Solutions Engineer",
-      period: "Jul 2023 — May 2025",
+      role: "Solutions Engineer",
+      period: "Jul 2023 – May 2025",
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "business"],
       summary:
-        "Enterprise integration, digital platforms and solution discovery across media and other client environments.",
+        "Enterprise projects for Sky Deutschland, Sky Italy, Italgas, BAPS and Mediaset, combining solution discovery, systems integration and technical delivery.",
       contributions: [
-        "Developed contract-first microservices for Sky Italy with OpenAPI, Java/Spring Boot and Kong, contributing to enterprise integration with Kubernetes, Terraform and Jenkins.",
-        "Customized a Digital Asset Management platform with Java, PHP and React, and contributed to image-editing and authentication features through AWS serverless modernization with Lambda, DynamoDB and Cognito.",
-        "Joined an on-site consulting engagement for Sky Deutschland in Munich, interviewing stakeholders and documenting use cases for the replacement of ScheduALL.",
-        "Delivered and maintained web solutions for Italgas, BAPS and Mediaset using WordPress, PHP and Figma, developed custom plugins and mentored a junior colleague.",
-        "Explored Camunda workflow orchestration and experimented with AI-assisted development, including Cline and internal Reply tools.",
+        "Sky Deutschland, Munich (on-site): cross-departmental stakeholder interviews and use-case documentation for the replacement of ScheduALL, a legacy broadcast resource management platform.",
+        "Sky Italy, Enterprise Integration: contract-first services with OpenAPI and Kong API Gateway for enterprise systems integration on Kubernetes.",
+        "Sky Italy, Digital Asset Management: platform customization and AWS serverless modernization, accelerating image editing and authentication features.",
+        "Italgas (gas distribution utility), BAPS and Mediaset: delivery and maintenance of digital solutions, technical coordination and mentoring of a junior colleague.",
+        "Early adoption of AI-assisted and agentic development tools.",
       ],
-      tools: ["Java", "Spring Boot", "OpenAPI", "AWS", "Terraform"],
+      tools: ["Java", "Spring Boot", "OpenAPI", "Kong", "AWS"],
     },
     {
       id: "gig",
       employer: "Gaming Innovation Group",
-      role: "Big Data Solutions Engineer",
-      period: "Jan 2022 — Jul 2023",
+      role: "Big Data Engineer",
+      period: "Jan 2022 – Jul 2023",
       location: "Saint Julian, Malta · Fully remote",
       focus: ["systems", "data"],
       summary:
-        "Event-driven data platforms supporting international products, regulatory reporting and downstream analytics.",
+        "Distributed data platforms for international Lottery, Sports and Casino products in regulated markets.",
       contributions: [
-        "Engineered microservices and distributed data pipelines supporting up to 5,000 messages per second across Lottery, Sports and Casino products.",
-        "Designed and implemented ETL and data warehousing workflows with RabbitMQ, NiFi, Avro, Kafka and ClickHouse within a Lambda Architecture.",
-        "Developed data reconciliation, validation and governance solutions for reporting requirements in markets including Serbia, Argentina, Croatia and Maryland, USA.",
-        "Owned assigned projects from solution design through deployment, monitoring and troubleshooting, working with internal teams and external regulatory stakeholders.",
-        "Implemented monitoring and alerting to detect processing failures and notify the relevant teams through Slack and email.",
-        "Supported BI, Data Science and QA teams, with exposure to FastAPI-based machine learning deployment workflows.",
+        "Data reconciliation, validation and governance supporting regulatory reporting in Serbia, Argentina, Croatia and Maryland (USA), working with internal teams and external regulatory stakeholders.",
+        "Event-driven services and real-time data pipelines handling up to 5,000 messages per second.",
+        "Technical ownership of assigned projects, from solution design to deployment, monitoring, alerting and troubleshooting.",
+        "Reliable data integration for Business Intelligence, Data Science and Quality Assurance teams, with exposure to ML deployment workflows.",
       ],
-      tools: ["Kafka", "RabbitMQ", "NiFi", "ClickHouse", "Python"],
+      tools: [
+        "Kafka",
+        "RabbitMQ",
+        "NiFi",
+        "ClickHouse",
+        "Kubernetes/OpenShift",
+      ],
     },
     {
       id: "evolution",
-      employer: "Evolution Gaming",
-      role: "Commercial & Business Intelligence Analyst",
-      period: "Jan 2021 — Jun 2021",
+      employer: "Evolution",
+      role: "Commercial Analyst",
+      period: "Jan 2021 – Jun 2021",
       location: "Saint Julian’s, Malta · Hybrid",
       focus: ["data", "business"],
       summary:
-        "KPI analysis for Key Account Managers and commercial leadership, including support for an expansion into newly regulated US markets.",
+        "Commercial analysis within Evolution's international B2B gaming business, during the expansion and integration of the NetEnt and Red Tiger brands.",
       contributions: [
-        "Designed and presented BI dashboards for Key Account Managers, supporting customer portfolio analysis and product performance evaluation across GGR, wagering, player activity, churn and retention, with month-on-month and year-on-year reporting.",
-        "Supported US commercial teams in newly regulated markets and reporting for the integrated NetEnt and Red Tiger brands.",
-        "Built analytical sources with Apache Hive and tailored Excel reports for commercial requirements and performance investigations.",
-        "Collaborated with Commercial Directors and Business Strategy leadership, occasionally engaging with C-level stakeholders, to connect analysis with commercial delivery planning.",
+        "BI dashboards designed, developed and presented to Key Account Managers, supporting commercial discussions and customer portfolio analysis.",
+        "KPI monitoring (GGR, wagering volumes, active players, retention, churn) with Month-over-Month and Year-over-Year analysis.",
+        "Support to US-based Key Account Managers in newly regulated American markets, and commercial reporting for NetEnt and Red Tiger.",
+        "Collaboration with Commercial Directors and Business Strategy leadership, occasionally in C-level discussions, on performance reviews and commercial delivery planning.",
       ],
       tools: ["Tableau", "Hive", "SQL", "Excel", "Jira"],
     },
     {
       id: "oney",
       employer: "Oney Insurance",
-      role: "Business & Data Solutions Analyst",
-      period: "Feb 2020 — Sep 2020",
+      role: "Business Solutions Engineer",
+      period: "Feb 2020 – Sep 2020",
       location: "Sliema, Malta · Hybrid",
       focus: ["data", "business"],
       summary:
-        "Business reconciliation, data integration and feasibility analysis for insurance operations serving European markets within the French Oney Group.",
+        "Business Solutions team within the IT department of Oney Insurance (Oney Group), supporting insurance products for European markets.",
       contributions: [
-        "Analyzed commercial and operational data to investigate discrepancies and support consistency across insurance systems.",
-        "Worked with business stakeholders to translate requirements into data transformation and integration workflows.",
-        "Contributed to feasibility analysis and machine learning proofs of concept for potential business applications.",
-        "Connected analytics and data engineering with the operational requirements of European insurance products, working directly with business stakeholders.",
+        "Translated business requirements into technical and functional specifications, taking part in business analysis with operational stakeholders.",
+        "Analyzed commercial and operational data to support reconciliation, discrepancy investigation and consistency across insurance systems.",
+        "Designed and developed data transformation and integration workflows.",
+        "Contributed to feasibility assessments and Machine Learning Proofs of Concept for business applications.",
       ],
       tools: ["Java", "Groovy", "SQL", "Python", "Excel"],
     },
@@ -197,7 +199,6 @@ export const portfolio = {
       issued: "Mar 2022",
     },
   ],
-  community: [],
   capabilities: [
     {
       title: "Engineering leadership",
@@ -247,18 +248,26 @@ export const portfolio = {
   education,
   toolkit: [
     {
-      title: "Programming & frameworks",
-      tools: "Java, Spring Boot, Python, SQL, JavaScript",
+      title: "Industrial (academic and lab)",
+      tools:
+        "PLC (Siemens TIA Portal, IEC 61131-3), OPC UA, Modbus, PROFINET, MATLAB, OMNeT++",
     },
     {
-      title: "Cloud & infrastructure",
-      tools:
-        "AWS, Oracle Cloud, Azure, Kubernetes/OpenShift, Docker, Terraform, Argo CD, GitOps, CI/CD",
+      title: "Programming & Frameworks",
+      tools: "Java, Spring Boot, Python, SQL, C/C++",
     },
     {
-      title: "Data & integration",
+      title: "Cloud & Infrastructure",
       tools:
-        "Kafka, RabbitMQ, NiFi, Avro, ClickHouse, PostgreSQL, Oracle, MySQL, Redis, Hive, DynamoDB",
+        "Kubernetes/OpenShift, Docker, AWS, Azure, Oracle Cloud Infrastructure, Terraform, Argo CD",
+    },
+    {
+      title: "Data & Integration",
+      tools: "Kafka, RabbitMQ, NiFi, ClickHouse, PostgreSQL, Oracle",
+    },
+    {
+      title: "Languages",
+      tools: "Italian (native), English (C1)",
     },
   ],
 } as const satisfies Portfolio;

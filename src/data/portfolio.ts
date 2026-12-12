@@ -55,13 +55,13 @@ export const portfolio = {
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "data", "business"],
       summary:
-        "Cross Factory is Sisal's area for accounting, regulatory compliance and enterprise integration, within the Flutter Entertainment group: terminal lifecycle across the retail network, retailer identity and access, regulatory reporting and integration with partner systems.",
+        "Cross Factory is Sisal's area for regulatory compliance, enterprise integration and accounting within the Flutter Entertainment group: terminal lifecycle across the retail network, retailer identity and access, regulatory reporting and integration with partner systems.",
       contributions: [
-        "Group ERP migration for revenue accounting, in a multi-party programme with Flutter and a Big Four consulting firm across the UK, India and Italy.",
-        "Working sessions with accounting, compliance and business departments, group stakeholders and external consultants, turning reporting needs, data sources and controls into tailored integration solutions.",
-        "Adapters, data mappings and re-engineered flows between the player account management platform and retail and online business platforms, aligned with the group standard.",
-        "Revenue reconciliation across systems, with traceability for financial controls, audits and regulatory obligations.",
-        "Integration and production operations on business-critical services.",
+        "Integration and production operations of business-critical, high-availability services in a regulated environment.",
+        "Adapters, data mappings and re-engineered event-driven flows between the player account management platform and the retail and online platforms, aligned with the group standard.",
+        "Reconciliation across systems with end-to-end traceability for controls, audits and regulatory obligations.",
+        "Working sessions with compliance and business departments, group stakeholders and external consultants, turning requirements, data sources and controls into tailored integration solutions.",
+        "Group ERP migration in a multi-party programme with Flutter and a Big Four consulting firm across the UK, India and Italy.",
       ],
       tools: ["Java", "Spring Boot", "Oracle Cloud Infrastructure", "Kafka"],
     },
@@ -73,15 +73,14 @@ export const portfolio = {
       location: "Rome, Italy · Fully remote",
       focus: ["leadership", "systems", "business"],
       summary:
-        "Technical delivery of Sisal Community, a fixed-price digital platform, in a client-facing solutions role.",
+        "End-to-end technical delivery of Sisal Community, a fixed-price digital platform, in a client-facing solutions role.",
       contributions: [
-        "Led end-to-end delivery: solution architecture, engineering standards, feasibility studies, team coordination and release planning within budget constraints.",
+        "Owned delivery from feasibility studies, solution architecture and engineering standards to release planning and production, within budget constraints.",
         "Translated business requirements into technical solutions and negotiated feature scope and delivery trade-offs with the client.",
         "Coordinated international vendors and stakeholders across the UK, Thailand and Albania.",
-        "Drove high-availability, event-driven distributed systems architecture, integrations and migrations.",
-        "Oversaw security, data governance and GDPR-related compliance, supporting technical audits and delivery quality.",
-        "Delivered the agreed scope on time and within budget, contributing to negotiations for a one-year extension into 2027 and the client's purchase of additional features beyond the original fixed-price scope.",
-        "Conducted technical interviews for ALTEN Italy and Switzerland.",
+        "Drove high-availability, event-driven distributed architecture, integrations and migrations.",
+        "Owned security, data governance and GDPR compliance, supporting technical audits.",
+        "Delivered the agreed scope on time and within budget; the client extended the programme into 2027 and purchased features beyond the original fixed-price scope.",
       ],
       tools: ["Java", "Spring Boot", "Kafka", "Azure Pub/Sub", "Kubernetes"],
     },
@@ -93,10 +92,10 @@ export const portfolio = {
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "data"],
       summary:
-        "Modernization of Sisal's Player Account Management platform, supporting player account operations in a regulated gaming environment.",
+        "Modernization of Sisal's Player Account Management platform, a 24/7 production system in a regulated environment.",
       contributions: [
         "Contributed to decomposing a legacy PL/SQL platform into approximately eight modular, event-driven services, streamlining development, testing and deployment.",
-        "Supported reliability, observability and continuous modernization of production services, collaborating with distributed teams in Italy and Albania.",
+        "Supported reliability, observability and continuous modernization of production services, with distributed teams in Italy and Albania.",
       ],
       tools: [
         "Java",
@@ -114,13 +113,13 @@ export const portfolio = {
       location: "Rome, Italy · Fully remote",
       focus: ["systems", "business"],
       summary:
-        "Enterprise projects for Sky Deutschland, Sky Italy, Italgas, BAPS and Mediaset, combining solution discovery, systems integration and technical delivery.",
+        "Enterprise projects across broadcasting, media and gas distribution for Sky Deutschland, Sky Italy, Italgas, BAPS and Mediaset: on-site discovery, systems integration and technical delivery.",
       contributions: [
-        "Sky Deutschland, Munich (on-site): cross-departmental stakeholder interviews and use-case documentation for the replacement of ScheduALL, a legacy broadcast resource management platform.",
+        "Sky Deutschland, Munich (on-site): cross-departmental stakeholder interviews and use-case documentation for the replacement of ScheduALL, the legacy platform scheduling broadcast facilities, equipment and crews.",
+        "Italgas, Italy's main gas distribution operator: delivery and maintenance of digital solutions.",
         "Sky Italy, Enterprise Integration: contract-first services with OpenAPI and Kong API Gateway for enterprise systems integration on Kubernetes.",
-        "Sky Italy, Digital Asset Management: platform customization and AWS serverless modernization, accelerating image editing and authentication features.",
-        "Italgas (gas distribution utility), BAPS and Mediaset: delivery and maintenance of digital solutions, technical coordination and mentoring of a junior colleague.",
-        "Early adoption of AI-assisted and agentic development tools.",
+        "Sky Italy: AWS serverless modernization of the Digital Asset Management platform.",
+        "BAPS and Mediaset: delivery and technical coordination, mentoring a junior colleague.",
       ],
       tools: ["Java", "Spring Boot", "OpenAPI", "Kong", "AWS"],
     },
@@ -132,12 +131,12 @@ export const portfolio = {
       location: "Saint Julian, Malta · Fully remote",
       focus: ["systems", "data"],
       summary:
-        "Distributed data platforms for international Lottery, Sports and Casino products in regulated markets.",
+        "Real-time, distributed data platforms for lottery, sports and casino products in regulated markets across Europe, Latin America and the US.",
       contributions: [
-        "Data reconciliation, validation and governance supporting regulatory reporting in Serbia, Argentina, Croatia and Maryland (USA), working with internal teams and external regulatory stakeholders.",
         "Event-driven services and real-time data pipelines handling up to 5,000 messages per second.",
-        "Technical ownership of assigned projects, from solution design to deployment, monitoring, alerting and troubleshooting.",
-        "Reliable data integration for Business Intelligence, Data Science and Quality Assurance teams, with exposure to ML deployment workflows.",
+        "Data reconciliation, validation and governance behind regulatory reporting in Serbia, Argentina, Croatia and Maryland (USA), investigating anomalies with internal teams and external regulators.",
+        "Technical ownership of assigned projects, from solution design to deployment, monitoring, alerting and troubleshooting in production.",
+        "Reliable data integration for Business Intelligence, Data Science and Quality Assurance teams, with exposure to ML model deployment workflows.",
       ],
       tools: [
         "Kafka",
@@ -155,14 +154,13 @@ export const portfolio = {
       location: "Saint Julian’s, Malta · Hybrid",
       focus: ["data", "business"],
       summary:
-        "Commercial analysis within Evolution's international B2B gaming business, during the expansion and integration of the NetEnt and Red Tiger brands.",
+        "Commercial analysis within Evolution's international B2B business, during the integration of the NetEnt and Red Tiger brands.",
       contributions: [
-        "BI dashboards designed, developed and presented to Key Account Managers, supporting commercial discussions and customer portfolio analysis.",
-        "KPI monitoring (GGR, wagering volumes, active players, retention, churn) with Month-over-Month and Year-over-Year analysis.",
-        "Support to US-based Key Account Managers in newly regulated American markets, and commercial reporting for NetEnt and Red Tiger.",
-        "Collaboration with Commercial Directors and Business Strategy leadership, occasionally in C-level discussions, on performance reviews and commercial delivery planning.",
+        "KPI analysis and dashboards for Key Account Managers, supporting B2B customer reviews.",
+        "Support to US-based Key Account Managers in newly regulated American markets.",
+        "Performance reviews with Commercial Directors and Business Strategy leadership.",
       ],
-      tools: ["Tableau", "Hive", "SQL", "Excel", "Jira"],
+      tools: ["SQL", "Hive", "Tableau"],
     },
     {
       id: "oney",
@@ -172,14 +170,13 @@ export const portfolio = {
       location: "Sliema, Malta · Hybrid",
       focus: ["data", "business"],
       summary:
-        "Business Solutions team within the IT department of Oney Insurance (Oney Group), supporting insurance products for European markets.",
+        "Business Solutions team within the IT department of Oney Insurance (Oney Group), serving European markets.",
       contributions: [
-        "Translated business requirements into technical and functional specifications, taking part in business analysis with operational stakeholders.",
-        "Analyzed commercial and operational data to support reconciliation, discrepancy investigation and consistency across insurance systems.",
-        "Designed and developed data transformation and integration workflows.",
-        "Contributed to feasibility assessments and Machine Learning Proofs of Concept for business applications.",
+        "Translated business requirements into technical and functional specifications with operational stakeholders.",
+        "Data transformation and integration workflows, with reconciliation and discrepancy investigation across systems.",
+        "Feasibility assessments and machine learning proofs of concept.",
       ],
-      tools: ["Java", "Groovy", "SQL", "Python", "Excel"],
+      tools: ["Java", "Groovy", "SQL", "Python"],
     },
   ],
   projects: [
@@ -201,56 +198,55 @@ export const portfolio = {
   ],
   capabilities: [
     {
-      title: "Engineering leadership",
+      title: "Solutions engineering & delivery",
       description:
-        "From feasibility to delivery, with responsibility for the decisions in between.",
+        "From discovery with the client to a system running in production, with responsibility for the decisions in between.",
       items: [
-        "Technical ownership",
-        "Architecture and feasibility studies",
-        "Team coordination",
-        "Release planning and engineering standards",
+        "On-site requirements discovery",
+        "Feasibility, architecture and scope negotiation",
+        "Technical leadership of fixed-price delivery",
+        "International clients, vendors and stakeholders",
       ],
     },
     {
-      title: "Business & commercial engagement",
+      title: "Critical systems & integration",
       description:
-        "Connecting technical choices to the people, priorities and constraints behind them.",
+        "Keeping business-critical services available, integrated and auditable.",
       items: [
-        "Requirements and stakeholder analysis",
-        "International clients and vendors",
-        "Scope negotiation",
-        "Commercial intelligence and KPI analysis",
+        "High-availability, event-driven systems",
+        "Enterprise and partner integration",
+        "Production operations, monitoring and alerting",
+        "Legacy modernization",
       ],
     },
     {
-      title: "Systems & integration",
-      description:
-        "Making services, platforms and data flows work together in enterprise environments.",
+      title: "Real-time data, security & compliance",
+      description: "Data that operators, auditors and regulators can rely on.",
       items: [
-        "Distributed and event-driven systems",
-        "Enterprise integration",
-        "Cloud infrastructure",
-        "Reliability and observability",
+        "Streaming pipelines up to 5,000 messages per second",
+        "Reconciliation, validation and anomaly investigation",
+        "Regulatory reporting and audits",
+        "Security, data governance and GDPR",
       ],
     },
     {
-      title: "Data & governance",
+      title: "Industrial automation & OT (academic and lab)",
       description:
-        "Building the paths from operational data to reporting and business decisions.",
+        "The engineering foundation of my M.Sc., and the direction of my work.",
       items: [
-        "Data engineering and BI",
-        "Reconciliation and validation",
-        "Regulatory reporting",
-        "Data governance and information security",
+        "PLC programming (IEC 61131-3) and PID control",
+        "Industrial networks: PROFINET, EtherCAT, OPC UA, Modbus, TSN",
+        "IoT and cyber-physical systems",
+        "Network security and deep learning on signals",
       ],
     },
   ],
   education,
   toolkit: [
     {
-      title: "Industrial (academic and lab)",
+      title: "Industrial & IoT (academic and lab)",
       tools:
-        "PLC (Siemens TIA Portal, IEC 61131-3), OPC UA, Modbus, PROFINET, MATLAB, OMNeT++",
+        "PLC (Siemens TIA Portal, IEC 61131-3), PID control, PROFINET, EtherCAT, OPC UA, Modbus, TSN, MQTT, CoAP, MATLAB, OMNeT++",
     },
     {
       title: "Programming & Frameworks",

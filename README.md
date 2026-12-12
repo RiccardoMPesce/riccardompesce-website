@@ -298,8 +298,9 @@ Course names and module references are rendered in English, with faithful
 translations of the transcript titles; the page displays “credits” rather than
 the Italian abbreviation CFU. Credit values and course years follow the transcripts;
 individual grades and personal identifiers are not
-included. The PDF files themselves are not published. Each activity expands
-independently within its course year.
+included. The PDF files themselves are not published. The website lists coursework by
+ascending course year, preserving the recorded order within each year. Each
+activity expands independently.
 
 The 32 named subjects retain verified historical UniCT syllabus references in
 `src/data/education.ts`. Each course keeps its existing description and adds a

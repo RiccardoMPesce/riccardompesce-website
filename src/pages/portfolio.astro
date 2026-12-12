@@ -19,18 +19,11 @@ const sections = [
   { id: "projects", label: "Projects" },
   { id: "capabilities", label: "Skills" },
 ] as const;
-const industrialCourses: readonly string[] = [
-  "Industrial Informatics",
-  "Industrial Automation Networks",
-  "Control Systems Technology",
-  "Internet of Things Based Smart Systems",
-  "Information Systems Security",
-];
 ---
 
 <Layout
   title={`Portfolio | ${config.site.title}`}
-  description="Riccardo M. Pesce, Computer Engineer: automation, control, OT security and the software, data and AI that run them. Client-facing experience, education and skills."
+  description="Riccardo M. Pesce, Computer Engineer: business-critical production systems in regulated industries, client-facing delivery and a degree in industrial automation, industrial networks and OT security."
 >
   <Header />
   <Breadcrumb />
@@ -93,15 +86,17 @@ const industrialCourses: readonly string[] = [
         >
           <p class="eyebrow">Summary</p>
           <h2 id="summary-title" class="section-title">
-            From systems engineering to technical leadership and B2B decisions.
+            Critical production systems, client-facing delivery, an industrial
+            foundation.
           </h2>
           <p class="reading-copy text-muted-foreground mt-6">
-            Computer Engineer (M.Sc., 110/110 cum laude) working on critical
-            systems where engineering meets the physical world: automation,
-            control, OT security and the software, data and AI that run them.
-            Client-facing by background: requirements on-site, scope
-            negotiation, vendor coordination and commercial analysis for Key
-            Account Managers. Italian (native), English (C1).
+            Computer Engineer (M.Sc., 110/110 cum laude) with six years on
+            business-critical, regulated production systems: integration,
+            real-time data, security and technical leadership, mostly facing the
+            client. My degree in industrial automation, industrial networks and
+            cyber-physical systems sets the direction: critical systems where
+            engineering meets the physical world. Italian (native), English
+            (C1).
           </p>
           <div
             class="mt-7 flex flex-col items-stretch gap-5 md:flex-row md:flex-wrap md:items-center"
@@ -125,7 +120,7 @@ const industrialCourses: readonly string[] = [
             </div>
             <div>
               <dt class="eyebrow">Experience</dt>
-              <dd class="mt-2 font-medium">Technical & commercial</dd>
+              <dd class="mt-2 font-medium">Critical systems · client-facing</dd>
             </div>
             <div>
               <dt class="eyebrow">Languages</dt>
@@ -142,12 +137,12 @@ const industrialCourses: readonly string[] = [
         >
           <p class="eyebrow">Experience</p>
           <h2 id="experience-title" class="section-title">
-            Experience connecting engineering, people and business needs.
+            Critical systems, built and run with the people who depend on them.
           </h2>
           <p class="section-intro">
-            From commercial analysis and data integration to systems engineering
-            and technical ownership. Open a role to explore the work and tools
-            behind it.
+            Regulated, high-availability production systems, from real-time data
+            and integration to technical leadership. Open a role to explore the
+            work and tools behind it.
           </p>
           <portfolio-explorer class="mt-7 block">
             <div data-controls hidden>
@@ -308,22 +303,11 @@ const industrialCourses: readonly string[] = [
                       grades are omitted. Credit values are expressed in
                       university credits.
                     </p>
-                    {[
-                      {
-                        label: "Industrial & Automation",
-                        subjects: education.coursework.filter(subject =>
-                          industrialCourses.includes(subject.name)
-                        ),
-                      },
-                      ...[1, 2, 3].map(year => ({
-                        label: `Year ${year}`,
-                        subjects: education.coursework.filter(
-                          subject =>
-                            subject.year === year &&
-                            !industrialCourses.includes(subject.name)
-                        ),
-                      })),
-                    ].map(({ label, subjects }) => {
+                    {[1, 2, 3].map(year => {
+                      const label = `Year ${year}`;
+                      const subjects = education.coursework.filter(
+                        subject => subject.year === year
+                      );
                       return (
                         subjects.length > 0 && (
                           <section
@@ -424,8 +408,7 @@ const industrialCourses: readonly string[] = [
             My work and contributions.
           </h2>
           <p class="section-intro">
-            A selection of projects and technical work across industrial
-            systems, distributed software and data.
+            Open-source and technical work outside client engagements.
           </p>
           <ProjectCarousel projects={portfolio.projects} plain />
         </section>
@@ -438,10 +421,11 @@ const industrialCourses: readonly string[] = [
         >
           <p class="eyebrow">Capabilities</p>
           <h2 id="capabilities-title" class="section-title">
-            Responsibilities across roles.
+            Responsibilities and foundations.
           </h2>
           <p class="section-intro">
-            The responsibilities that run across my professional experience.
+            What runs across my professional experience, and the industrial
+            foundation behind it.
           </p>
           <div class="mt-7 grid gap-4 md:grid-cols-2">
             {
